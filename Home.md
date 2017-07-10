@@ -1,6 +1,6 @@
 **Combining with minimalist-theme-helper**
 
-To back this theme, an additional module that provides some code-behind-logic is available at https://github.com/silverstripe-australia/minimalist-theme-helper. This module defines a basic controller extension that implements the `onBeforeInit` method; this subsequently Requirements:: includes all the needed CSS and JS. 
+To back this theme, an additional module that provides some code-behind-logic is available at https://github.com/symbiote-library/silverstripe-minimalist-theme-helper. This module defines a basic controller extension that implements the `onBeforeInit` method; this subsequently Requirements:: includes all the needed CSS and JS. 
 
 To override the way this information is included, you should set
 
